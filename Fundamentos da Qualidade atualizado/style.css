@@ -1,0 +1,44 @@
+/*
+*Seletor de tag "nome da tag"
+*Seletor de id "#"
+*Seletor de classe "."
+
+propriedade{valor}
+paleta de cores : #acd0dd (azul)
+#789b2a (verde)
+
+#img{ display:flex;
+margin-left: auto; 
+margin-right: auto;}
+
+*/
+body{background-color: rgb(93, 92, 92);}
+*{padding: 0px; margin: 0px;}
+header{background-color: rgb(170, 170, 170); border-radius: 5px;}
+
+header h1{text-align: center;}
+header h3{text-align: left;}
+
+#img{display:flex;
+margin-left: auto; 
+margin-right: auto;
+padding-bottom: 30px;}
+
+.back1{background-color: rgb(170, 170, 170); padding: 10px; margin: 10px; border-radius: 15px;}
+
+main h2{text-align: center; padding-bottom: 5px;}
+
+section{background-color: rgb(170, 170, 170);
+margin: 10px; padding: 10px; text-align: justify; border-radius: 15px;}
+
+section h2{padding-top: 20px;}
+section h1{text-align: center;}
+.base1{margin:auto; padding-right: 10px; padding-left: 15px;}
+.base2{width: 50%; padding-left: 30px; padding-right: 20px; padding-bottom: 15px;}
+
+footer{text-align: center;padding: 10px; background-color: rgba(18, 80, 26, 0.199);}
+
+
+.container{display: flex;}
+
+#border{border-right: 2px solid rgb(243, 247, 243);}
